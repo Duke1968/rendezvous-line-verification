@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checks": {
+    "uint256_accumulation_cases": 2288,
+    "upper_direct_laws": 168,
+    "upper_valid_laws": 65,
+    "upper_invalid_laws": 103,
+    "complete_small_lower_cell_pairs": 9504,
+    "small_directed_cell_comparisons": 48806
+  },
+  "seed": 20261207,
+  "seconds": 1.138021407999986,
+  "scope": "Independent exact small-instance comparisons and multiword accumulation boundaries; supplements the complete replay, not a replacement."
+}

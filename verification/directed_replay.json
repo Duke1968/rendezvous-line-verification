@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "horizon": 18,
+  "signed_heads_covered": 262144,
+  "half_cells": 6137,
+  "signed_cells": 12274,
+  "represented_signed_class_entries": 150651076,
+  "anchor": "106198169060287/25000000000000",
+  "test_price": "424879303064063/100000000000000",
+  "directed_price": "233578988027236997861305243/54975371673600000000000000",
+  "derived_directed_floor": "233578988027236997861305243/54975371673600000000000000",
+  "suffix_floors": {
+    "0": "106198169060287/25000000000000",
+    "1": "724792676241/200000000000",
+    "2": "3542738645861/1000000000000",
+    "3": "3692976673857/1000000000000",
+    "4": "77354471599/20000000000",
+    "5": "800450749693/200000000000",
+    "6": "4100512750631/1000000000000",
+    "7": "4156045230237/1000000000000"
+  },
+  "gram_scale": 67108864,
+  "gram_unit": 9007199254740992,
+  "center_denominator": 68719476736,
+  "minimum_same_residual_numerator": 1966664419,
+  "minimum_cross_residual_numerator": 1966837702,
+  "strict_uniform_residual": "1966664419/9007199254740992",
+  "even_limb_max_squared_norms": [
+    4496726770,
+    8719738025
+  ],
+  "odd_limb_max_squared_norms": [
+    5442325195,
+    8729308181
+  ],
+  "block_triangular": [
+    true,
+    true
+  ],
+  "seconds": 20.28525354299927,
+  "format": "rendezvous-directed-price-replay-v1",
+  "directed_price_decimal": "4.248793248985074886442490756312280758379014507349042316598192589540823",
+  "claim": "The common-direction game value is at least directed_price.",
+  "certificate_record_sha256": "8ab450959b57256703861093ae10404a86b582c293c5f8e357f2d315498489f5",
+  "authenticated_inputs": {
+    "data/directed18_center.npz": "b29ffeba2d129ece516a2806cf3cc3f98b2e97f0db555a4b85f1c1c41281443b",
+    "data/directed18_factor.npz": "cac66c658a58bc8ea1d233142c168d9dbfdd01a4010b6d46d6b440b2bb4820ea",
+    "directed18_corners.c": "c4e40d21388ed3ac020aa4192d2c122f3e67c4364bdbe18f9f9621e9f2639d4b",
+    "integer_arithmetic.py": "6401217f43a2da142e1e3db01d53d327fa4d154fc11b8839bc324541d0f18ce3",
+    "suffix_gram_d0.npz": "861e83160771966843143003b487a0a5df147aea0414e7075c225f70c1f9961d",
+    "suffix_gram_d1.npz": "fd3613c237abee5d8337c5cc4ef60ce13a4528f07dd91e2cf6bb496684ed0f38",
+    "suffix_gram_d2.npz": "f438f7eaded7d3b8819c8d7f940e7de8edc29554ba359afd79c31210705417c0",
+    "suffix_gram_d3.npz": "f29c47e6780c5058b2499cfed3310c52a7176cc3dd32e0726ec93411a1430f44",
+    "suffix_gram_d4.npz": "4113c8aed54d06561e7ba82428e8adc8d89a18a371cd81319882a7ac0f5f1592",
+    "suffix_gram_d5.npz": "4f232829498926c1d03ba1c6b18fa8e1c53a70c3806705c20a0bab9c6c17dd59",
+    "suffix_gram_d6.npz": "6bd23217dcec8b91cb0ae804acf634f97563ad74fad13ceda4260645dc50d8c2",
+    "suffix_gram_d7.npz": "cad0ef6d626c79055dd31330003f9ae09fe09f82afe07985af36ec56e8e7090b",
+    "verify_directed18.py": "fcca53c4eb004bb1c709715df435997e41f922be9c917b0ac8ab28490a23f290",
+    "verify_directed_price.py": "dc3f046c581ad5a6a65c17dbeb80003846c57bf5e682faf75cd4b9385929a0da",
+    "verify_suffix.py": "6e89e584dbf8888610ca4b4e3ac984d238af64ac7b71f7feeef968ee67c82ac1"
+  },
+  "arithmetic": "integer/rational; bounded integer dot products represented exactly in binary64",
+  "threads": 2,
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5"
+  }
+}
