@@ -5,19 +5,27 @@ Verification data and code accompanying **Structural Certificates and Bounds for
 Two players start two units apart on a line, move at speed at most one, and use independent copies of the same randomized strategy without a shared orientation. The manuscript treats arbitrary private memory, waiting, and changes of direction. For the infimum expected meeting time, the certificates establish the numerical hypotheses giving
 
 $$
-4.24942387194008<R<4.25068382821627.
+4.24942708054008<R<4.25068382821627.
 $$
 
 The exact rational enclosure is L ≤ R ≤ U, where
 
 ```text
-L = 912556827841218424699207 / 214748364800000000000000
+L = 912557516882821721979207 / 214748364800000000000000
 
 U = 3446952965585928713032902685485222132331530382923662848 /
     810917279404520640591324440232748291968270126960304339
 ```
 
-The gap is below 0.001260, and the exhibited strategy is within 0.0297% of optimal. These statements do not determine whether the optimum is 17/4.
+The gap is below 0.001257, and the exhibited strategy is within 0.0296% of optimal. These statements do not determine whether the optimum is 17/4.
+
+## Residual extension and consistency result — 7 December 2026
+
+The improved lower endpoint uses the unchanged v1.0.0 base data together with the [compact lower supplement](LOWER_EXTENSION.md). Its [ZIP](Rendezvous_Lower_Extension.zip), [checksum](LOWER_EXTENSION_SHA256SUMS), [connected exact replay](EXTENSION_REPLAY.json), and [mathematical report](CONSISTENCY_CONCLUSION.md) are available here.
+
+Retaining and recentering a scaled nonnegative residual adds exactly 0.0000032086 to the safely rounded original lower bound, closing approximately 0.25466% of the preceding interval. The same supplement supplies an exact common 21-step private-word law with lower-comparison value 4.2499566265330152922… < 4.25. That establishes a limitation of restoring finite-word consistency with the archived hybrid weights and disclosed continuation prices fixed. It is not an upper bound on the rendezvous value and does not obstruct reoptimized weights or stronger tail comparisons.
+
+The original base lower endpoint is 912556827841218424699207 / 214748364800000000000000. Its v1.0.0 archive and historical audit records remain unchanged. The supplement’s combined entry point replays all original certificates and all new checks; the completed run took 327.87 seconds on the audit machine. The supplement additionally requires SciPy for factor proposals, approximately 6 GiB memory, and 2 GiB temporary disk. All proof acceptance checks remain exact; no optimizer is required.
 
 ## Download and integrity
 
@@ -90,4 +98,4 @@ The checker needs Python 3 and the same `cc` compiler, and writes its result nex
 
 ## Citation
 
-Please cite the accompanying manuscript by Steve Alpern, Donglei Du, and Pierre Leone, **Structural Certificates and Bounds for Symmetric Rendezvous on the Line**, and identify certificate release **v1.0.0** when describing a reproduction. [CITATION.cff](CITATION.cff) provides bibliographic metadata for the certificate collection. An arXiv identifier and DOI are intentionally omitted until assigned.
+Please cite the accompanying manuscript by Steve Alpern, Donglei Du, and Pierre Leone, **Structural Certificates and Bounds for Symmetric Rendezvous on the Line**, and identify both base certificate release **v1.0.0** and the fixed revision of the **7 December 2026 extension** when reproducing the improved bound. [CITATION.cff](CITATION.cff) provides bibliographic metadata for the certificate collection. An arXiv identifier and DOI are intentionally omitted until assigned.

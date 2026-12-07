@@ -1,0 +1,53 @@
+{
+  "status": "PASS_COMPLETE_LOWER_EXTENSION",
+  "original_archive_unchanged": true,
+  "original_inputs_authenticated": 40,
+  "base_full_replay_performed": true,
+  "original_lower_exact": "912556827841218424699207/214748364800000000000000",
+  "unrounded_original_lower": "1877020523784136044561763364047458115050777163511774945550343394612587505/441711766194596082395824375185729628956870974218904739530401550323154944",
+  "certified_increment": "16043/5000000000",
+  "lower_exact": "912557516882821721979207/214748364800000000000000",
+  "lower_decimal": "4.249427080540087642051312141120433807373046875",
+  "upper_exact": "3446952965585928713032902685485222132331530382923662848/810917279404520640591324440232748291968270126960304339",
+  "upper_decimal": "4.2506838282162678739660629569229475088535021497177268984822185233176373965622323",
+  "gap_exact": "218854011326161077843854455874961404012504516247014023290764949833850120827/174143159740185525294835428606258027110178983249413751310594867200000000000000",
+  "gap_decimal": "0.0012567476761802319147508158025137014804552747177268984822185233176373965622323202",
+  "strict_display_lower": "4.24942708054008",
+  "strict_display_upper": "4.25068382821627",
+  "gap_closure_percent": "0.25465963070777402687250254822301565235908549975378183206979422488797663543985999",
+  "coherent_comparison_feasible_value": "37910735314717799402951217622783589941948520661727140132821/8920264051175557162767940971598601425571020800000000000000",
+  "coherent_comparison_feasible_decimal": "4.2499566265330152922073261324077135021371548514307231666903507240251893835526838",
+  "coherent_comparison_deficit_from_17_over_4": "386902778318538812531506510466116728317738272859867179/8920264051175557162767940971598601425571020800000000000000",
+  "coherent_scope": "Upper bound on the minimum of the fixed archived hybrid comparison after full cross-cell consistency; not an upper bound on R. Mixing and continuation prices are fixed.",
+  "stages": [
+    {
+      "stage": "base_complete",
+      "status": "PASS",
+      "seconds": 92.48458879499958
+    },
+    {
+      "stage": "parent_residual",
+      "status": "PASS",
+      "seconds": 26.186951207000675
+    },
+    {
+      "stage": "scaled_psd",
+      "status": "PASS",
+      "seconds": 202.40772486700007
+    },
+    {
+      "stage": "scaled_moments",
+      "status": "PASS",
+      "seconds": 2.9230170610026107
+    },
+    {
+      "stage": "coherent_ceiling",
+      "status": "PASS",
+      "seconds": 2.4303415150025103
+    }
+  ],
+  "seconds": 327.8668402250005,
+  "requires_optimizer": false,
+  "factorization_role": "SciPy proposes a dyadic Gram factor; every resulting PSD residual and scalar bound is verified exactly.",
+  "proof_dependencies_connected": true
+}
