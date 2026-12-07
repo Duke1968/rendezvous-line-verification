@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite the accompanying manuscript and identify this versioned certificate collection when reproducing the results."
+title: "Structural Certificates and Bounds for Symmetric Rendezvous on the Line: Exact Certificates"
+version: 1.0.0
+repository-code: "https://github.com/Duke1968/rendezvous-line-verification"
+authors:
+  - family-names: Alpern
+    given-names: Steve
+  - family-names: Du
+    given-names: Donglei
+  - family-names: Leone
+    given-names: Pierre
+abstract: >-
+  Fixed numerical certificates and verification code for lower and upper
+  bounds in symmetric rendezvous on the line with initial separation two,
+  speed at most one, independent private randomness, and no shared
+  orientation. The collection includes the directed continuation foundation,
+  the complete lower matrix certificate, a literal finite upper strategy,
+  and a horizon-eight certificate with an attaining rational law.
+keywords:
+  - symmetric rendezvous
+  - exact certificates
+  - copositive optimization
+  - semidefinite certificates
+  - renewal strategies
