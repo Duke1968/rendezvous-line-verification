@@ -1,4 +1,18 @@
-# Exact certificates for symmetric rendezvous on the line
+# Symmetric rendezvous on the line
+
+## Version 3 numerical verification
+
+**Near-Tight Bounds for Symmetric Rendezvous on the Line Refute the 4.25 Conjecture**
+
+Steve Alpern, Donglei Du, Qiaoming Han and Pierre Leone
+
+The new comparison gives **4.250419600003733045 < V < 4.250674441443631378**. The [verification guide](v3/README.md) explains what can be checked directly and which comparisons require prepared inputs. The [v3.0.0 release](https://github.com/Duke1968/rendezvous-line-verification/releases/tag/v3.0.0) includes the verification script, compact data, extended replay archive and exact rational endpoints.
+
+## Earlier versions
+
+The [v2.0.0 release](https://github.com/Duke1968/rendezvous-line-verification/releases/tag/v2.0.0) contains the [reference comparisons](v2/README.md) and a separate full-cover proof that V exceeds 4.25. The description below concerns the original release and its December 7 extension.
+
+## Version 1 and the December 7 extension
 
 Verification data and code accompanying **Structural Certificates and Bounds for Symmetric Rendezvous on the Line**, by **Steve Alpern, Donglei Du, and Pierre Leone**.
 
