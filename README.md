@@ -1,5 +1,9 @@
 # Symmetric rendezvous on the line
 
+## Archival edition v4.0.1
+
+The [v4 guide](v4/README.md), driver, exact endpoints and checksums support the [four-author manuscript](https://arxiv.org/abs/2612.11977v4). Download the four numerical archives separately from the original [v4.0.0 release](https://github.com/Duke1968/rendezvous-line-verification/releases/tag/v4.0.0). All verification files retain their original contents.
+
 ## Version 3 numerical verification
 
 **Near-Tight Bounds for Symmetric Rendezvous on the Line Refute the 4.25 Conjecture**
